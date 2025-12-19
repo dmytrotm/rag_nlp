@@ -1,0 +1,11 @@
+gradio
+litellm
+python-dotenv
+sentence-transformers
+rank_bm25
+torch
+numpy
+pymorphy3
+pymorphy3-dicts-uk
+beautifulsoup4
+symspellpy
